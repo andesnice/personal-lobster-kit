@@ -48,3 +48,12 @@
 最終分享ZIP以明確檔案類型白名單建立；重新開啟逐檔掃描憑證模式、原owner／原環境識別字串，以及與製作端配置中秘密值的完整比對。通過才交付；不含.env、OAuth、session、log、備份、私有驗證證據或客戶資料。各檔雜湊見SHA256SUMS.txt。
 
 這份報告不代表接收者已部署完成。請按START-HERE／DOCKER-README做本人環境的最後驗收。
+
+## v6 增量驗證（2026-12-04）
+
+- 原生 Node 初始化與HELD骨架 12項回歸通過；快照匯出5項（dry-run／明確write、來源雜湊與去信箱、冪等、拒秘密／私密檔／穿越／大小寫碰撞／符號連結、既有資料保留）通過。
+- portable PowerShell／真Git：不變、ff、ignored應用設定、本機修改、未追蹤、錯remote／branch、分歧、離線與互斥；Legacy argument passing下帶空白gh位置；HTTP舊多載缺陷重現與新解析，均通過。
+- 新通用wrapper以Linux portable PowerShell與隔離真Git、fixture gh API驗證：重跑保留筆記、private/main連接、重連拒絕、更新commit、本機修改擋住且不前移成功時間、逐檔備份及同名manifest不碰撞、public拒絕。不是實際登入GitHub新帳號或Windows實機。
+- 真本機HTTP伺服器及Chromium：本機／連接兩模式、搜尋、Obsidian URI、更新子程序與自然10秒輪詢、360／390／768／1280寬度、缺token／跨origin／未知路徑拒絕、無頁面錯誤；fixture更新不等於真實GitHub端到端。
+- 架構HTML以實際file路徑開啟；7節點／6連線、文字邊界及總機高於兩案、四種寬度、零外部請求／頁面錯誤通過，製作端目視完成。此為方法圖，不是實際多agent隔離證明。
+- 本版沒有改Gateway部署核心與runtime image，未重做無變更的正式服務驗收。新通用版Windows5.1／Mac真機、本人OAuth／模型及Obsidian實際開檔仍未驗；不借用私版Windows截圖冒充本包驗收。

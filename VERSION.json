@@ -1,6 +1,6 @@
 {
-  "version": "5.1.0",
-  "date": "2026-11-16",
+  "version": "6.0.0",
+  "date": "2026-12-04",
   "runtime_image": "ghcr.io/openclaw/openclaw:2026.10.7",
   "initial_agents": [
     "main"
@@ -18,5 +18,12 @@
   ],
   "project_scaffold": "held-only",
   "contains_original_credentials": false,
-  "contains_original_private_memory": false
+  "contains_original_private_memory": false,
+  "optional_memory": {
+    "windows_ui": true,
+    "local_first": true,
+    "github_sync": "private-main-ff-only",
+    "scheduled_tasks": false,
+    "original_notes_included": false
+  }
 }

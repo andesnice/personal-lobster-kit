@@ -127,3 +127,7 @@ ssh -N -L 19789:127.0.0.1:19789 your-user@your-server
 - 架構及分身方法：ARCHITECTURE.md／ARCHITECTURE.html；角色、3個通用skills及待驗專案骨架已收錄，但初始仍只有main。
 - 控制台需要密鑰：Windows雙擊5-DOCKER-TOKEN.bat；Mac／Linux用Docker START入口加token，僅在自己的互動終端顯示既有token。
 - 舊版升級：UPGRADE-EXISTING.md；根目錄CHECK-SAFE.bat是去敏診斷，不是修復／重裝工具。
+
+## v6 選配記憶介面
+
+完成龍蝦安裝後，Windows 可另外執行根目錄 `6-MEMORY.bat`。這不是安裝龍蝦的第六個必做步驟；也可不安裝龍蝦而單獨使用本機記憶介面。細節見 [memory/README.md](memory/README.md)。本機模式不連 GitHub；私有倉庫下載須本人另行連接，無自動排程。

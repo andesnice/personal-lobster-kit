@@ -1,4 +1,4 @@
-# v5 架構：總助理統籌，分身按案執行
+# v6 架構：總助理統籌，分身按案執行
 
 本包是可重建的方法與乾淨配置，不是原作者的模型、聊天或權限。離線圖解：ARCHITECTURE.html。
 
@@ -44,3 +44,11 @@ owner交辦 → 查專案／工程師索引 → 讀該案STATUS與規則 → 選
 docker compose exec gateway node /home/node/.openclaw-personal-lobster/workspace/tools/new-project.mjs sample-a "我的專案"
 ```
 只建立projects/sample-a/{PERSONA.md,STATUS.md,REGISTRATION.json,workspace/}；狀態HELD，既有專案ID會拒絕，不改配置或自動登記路由。之後由總助理依專案索引與隔離門檻核對再另行啟用。
+
+## v6：記憶正文與展示介面分離
+
+原始 Markdown／唯一 STATUS → 本人明列來源的去敏快照 → 本人私人 GitHub → 電腦 ff-only 展示副本 → Obsidian／本機網頁。這是可選單向鏈，發布由本人審核並 commit/push；不宣稱已具備自動發布。
+
+不需要同步時，用獨立 local-vault，本機 Obsidian 編輯、網頁每 10 秒刷新。連接 GitHub 時另用 repository/vault，local-vault 不搬移不覆寫。UI 不形成第二份記憶資料庫、不開語意索引，不取得 Gateway、客戶服務或跨案金鑰。完整入口與限制：[memory/README.md](memory/README.md)。
+
+預設仍單一 main／自己的 Codex／空 fallbacks。任務能力分級見 workspace/standards/模型能力派工.md；方法更新不等於自動改 live 配置。Windows UI 為選配，不聲稱三平台 UI 均已完成。

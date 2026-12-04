@@ -1,4 +1,4 @@
-# 個人龍蝦安裝包（OpenClaw）v5.1
+# 個人龍蝦安裝包（OpenClaw）v6
 
 ## 這是什麼
 一包可以**在自己電腦上架起一隻獨立 AI 助理（龍蝦）**的安裝腳本，底層是 [OpenClaw](https://docs.openclaw.ai)，用你自己的 ChatGPT／Codex 帳號當大腦。
@@ -68,3 +68,13 @@
 
 ## 授權
 尚未指定授權；預設保留著作權。
+
+## v6：自己的記憶介面（選配）
+
+Windows 執行 `6-MEMORY.bat` 即可先用本機 Obsidian／搜尋網頁；連接自己的私人 GitHub 後可手動拉取筆記，不含原作者文件、不安裝同步排程。發布端可用明列來源快照工具，不把工作區整包推上網。
+
+- [完整記憶模組說明](memory/README.md)
+- [版本變更](CHANGELOG.md)
+- [既有使用者升級](UPGRADE-EXISTING.md)
+
+Mac／Linux 龍蝦安裝不變；此版一鍵網頁入口是 Windows 選配，並非三平台 UI 實測完成。範本與方法存在不等於帳號、實際路由、沙盒或業務服務已開通。
